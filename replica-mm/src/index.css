@@ -5,6 +5,13 @@
 
 body {
   @apply bg-black text-white ;
-  font-family: "Schibsted Grotesk", sans-serif;
+
  
+}
+
+.font-schibsted {
+  font-family: "Schibsted Grotesk", sans-serif;
+}
+.font-geist {
+  font-family: "Geist", sans-serif;
 }

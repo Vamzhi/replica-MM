@@ -4,10 +4,10 @@ import { Link } from 'react-router-dom';
 const BackButton = () => {
   return (
    <>
-   <div className="absolute top-6 right-10">
+   <div className="absolute font-schibsted top-5 right-10">
           <Link
             to="/about"
-            className="text-gray-300 hover:text-white  text-[20px] transition"
+            className="text-white hover:text-[#ababab] font-semibold  text-[24px] transition"
           >
             About
           </Link>

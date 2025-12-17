@@ -10,38 +10,33 @@ import logo6 from "../assets/6.png";
 
 const About = () => {
   return (
-    <div className="flex flex-col md:flex-row min-h-screen text-white font-grotesk">
+    <div className="flex flex-col md:flex-row min-h-screen text-white font-schibsted">
 
       
-      <div className="w-full md:w-[340px] shrink-0 md:sticky md:top-0 md:h-screen">
+      <div className="w-full md:w-85 shrink-0 md:sticky md:top-0 md:h-screen">
         <Sidebar />
       </div>
 
-      <div className="flex-1 pt-6 pr-6 md:pr-12 pl-6 md:pl-[100px]">
+      <div className="flex-1 pt-6 pr-6 md:pr-12 pl-6 md:pl-25">
 
        
         <div className="flex justify-end mb-6 md:mb-10">
           <Link
             to="/"
-            className="text-gray-200 font-semibold hover:text-white text-[20px] md:text-[24px]"
+            className="text-white hover:text-[#ababab] font-semibold text-[22px] md:text-[24px]"
           >
             Back
           </Link>
         </div>
 
-        <hr className="border-neutral-700 md:mt-[185px] mb-10" />
+        <hr className="border-[#383838] md:mt-46.25 mb-6" />
 
         
-        <h2 className="text-[12px] font-bold my-7">About Me</h2>
+        <h2 className="text-[12px] font-bold my-8">About Me</h2>
 
         
         <div
-          className="
-            space-y-6 md:space-y-8 
-            text-[18px] md:text-[24px] 
-            leading-relaxed 
-            text-gray-200 
-            max-w-full md:max-w-[700px]
+          className="space-y-6 md:space-y-8  text-[18px] md:text-[24px] font-medium  text-gray-200 max-w-full md:max-w-175
           "
         >
           <p>
@@ -69,13 +64,13 @@ const About = () => {
           </p>
         </div>
 
-        <hr className="border-neutral-700 mt-16" />
+        <hr className="border-[#383838] mt-16" />
 
         
         <div className="mt-6">
-          <h2 className="text-[12px] font-bold mb-8">Client List</h2>
+          <h2 className="text-[12px] font-bold ">Client List</h2>
 
-          <div className="w-[80%] flex flex-wrap items-center gap-10 md:gap-20 text-gray-300">
+          <div className="w-[80%] mt-18 flex flex-wrap items-center gap-10 md:gap-20 text-gray-300">
             <img src={logo1} className="h-5" alt="logo1" />
             <img src={logo2} className="h-12" alt="logo2" />
             <img src={logo3} className="h-6" alt="logo3" />
@@ -84,15 +79,12 @@ const About = () => {
             <img src={logo6} className="h-11" alt="logo6" />
           </div>
 
-          <hr className="border-neutral-700 mt-14 mb-20" />
+          <hr className="border-[#383838] mt-14 mb-20" />
         </div>
 
        
-        <div>
-          <a className="text-xl font-bold  hover:text-gray-300" href="/contact">
-            Contact Me
-          </a>
-        </div>
+       <div className="mt-50 pt-36 pb-6"><a className="text-[25px] font-semibold" href="mailto:hello@figma.com">Contact me</a></div>
+      
 
       </div>
     </div>

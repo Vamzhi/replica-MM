@@ -2,7 +2,7 @@ import React from "react";
 
 const SkillsSection = () => {
   return (
-    <section className="w-full font-grotesk md:w-[1075px]  pl-6 md:pl-12 mt-7">
+    <section className="w-full font-schibsted md:w-268.75  pl-6 md:pl-12 mt-7">
 
      
       <h2 className="text-[12px] font-bold mb-8">Skills</h2>
@@ -16,7 +16,7 @@ const SkillsSection = () => {
           <div>
             <h3 className="text-[15px] text-gray-300 mb-4">Project Management</h3>
 
-            <ul className="list-disc pl-5 space-y-1 font-medium  text-white text-[15px]">
+            <ul className="list-disc pl-5 space-y-1 font-medium font-schibsted  text-white text-[15px]">
               <li>Budget Management & Forecasting</li>
               <li>Timeline Development & Execution</li>
               <li>Vendor & Contract Negotiation</li>
@@ -30,7 +30,7 @@ const SkillsSection = () => {
               Communication & Collaboration
             </h3>
 
-            <ul className="list-disc pl-5 space-y-1 font-medium  text-white text-[15px]">
+            <ul className="list-disc pl-5 space-y-1 font-medium font-schibsted  text-white text-[15px]">
               <li>Cross-Functional Team Leadership</li>
               <li>Client Relationship Management</li>
               <li>Stakeholder Communication</li>
@@ -45,7 +45,7 @@ const SkillsSection = () => {
             Strategic & Creative Oversight
           </h3>
 
-          <ul className="list-disc pl-5 space-y-1 font-medium  text-white text-[15px]">
+          <ul className="list-disc pl-5 space-y-1 font-medium font-schibsted  text-white text-[15px]">
             <li>Creative Strategy Development</li>
             <li>Talent Relations & Management</li>
             <li>Creative Direction Oversight</li>
@@ -57,7 +57,7 @@ const SkillsSection = () => {
         
 
       </div>
-      <hr className="border-neutral-700 mt-20 " />
+      <hr className="border-[#383838] mt-20 " />
 
     </section>
   );
